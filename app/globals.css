@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-space);
+  --font-sans: var(--font-inter);
+
+  --color-terra-50: #fdf3ee;
+  --color-terra-100: #f9e0d3;
+  --color-terra-200: #f1c4ab;
+  --color-terra-300: #e8a287;
+  --color-terra-400: #dd8b67;
+  --color-terra-500: #c96f4a;
+  --color-terra-600: #b05a37;
+  --color-terra-700: #8c452b;
+
+  --color-char-950: #141210;
+  --color-char-900: #23201d;
+  --color-char-800: #2f2b27;
+  --color-char-700: #403a34;
+  --color-char-600: #575048;
+
+  --color-sand-50: #faf6f0;
+  --color-sand-100: #f4ede2;
+  --color-sand-200: #e9dcc8;
+  --color-sand-300: #d9c6a8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-sand-50);
+  color: var(--color-char-900);
+}
+
+::selection {
+  background-color: var(--color-terra-500);
+  color: #ffffff;
+}
+
+@keyframes ken-burns {
+  from {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
