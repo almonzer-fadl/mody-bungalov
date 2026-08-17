@@ -12,7 +12,7 @@ const inter = Inter({
   subsets: ["latin", "latin-ext"],
 });
 
-const siteUrl = "https://modybungalov.com";
+const siteUrl = "https://modybungalov.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=80",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Mody Bungalov - doğayla iç içe bungalov",
